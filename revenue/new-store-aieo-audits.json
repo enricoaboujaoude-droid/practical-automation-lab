@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T16:09:36.003Z",
-  "source_queue_created": "2026-11-28T16:09:31.599Z",
+  "generated_at": "2026-11-29T16:14:07.708Z",
+  "source_queue_created": "2026-11-29T16:14:01.970Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
@@ -8,13 +8,13 @@
   "passed": 10,
   "results": [
     {
-      "domain": "amelinanie.com",
-      "store_name": "Amelinanie Italy",
-      "origin": "https://amelinanie.com",
+      "domain": "huuddressat.com",
+      "store_name": "Huud Dressat Mauritius",
+      "origin": "https://huuddressat.com",
       "score": 80,
       "sample": {
-        "products": 50,
-        "variants": 50,
+        "products": 18,
+        "variants": 80,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -31,74 +31,16 @@
       "recommendations": [
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
       ],
-      "audited_at": "2026-11-28T16:09:32.332Z",
+      "audited_at": "2026-11-29T16:14:02.997Z",
       "ok": true
     },
     {
-      "domain": "aminoeurope.com",
-      "store_name": "Amino Europe Spain",
-      "origin": "https://aminoeurope.com",
-      "score": 46,
+      "domain": "hypehavenstyle.com",
+      "store_name": "HypeHaven United States",
+      "origin": "https://hypehavenstyle.com",
+      "score": 6,
       "sample": {
         "products": 50,
-        "variants": 57,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 96,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 16
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
-      ],
-      "audited_at": "2026-11-28T16:09:32.818Z",
-      "ok": true
-    },
-    {
-      "domain": "amourbags.com",
-      "store_name": "AirpodsBag Turkey",
-      "origin": "https://amourbags.com",
-      "score": 51,
-      "sample": {
-        "products": 21,
-        "variants": 21,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 61.9
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
-      ],
-      "audited_at": "2026-11-28T16:09:33.177Z",
-      "ok": true
-    },
-    {
-      "domain": "angorastoreperu.com",
-      "store_name": "ANGORASTORE Peru",
-      "origin": "https://angorastoreperu.com",
-      "score": 11,
-      "sample": {
-        "products": 36,
         "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
@@ -107,11 +49,11 @@
         "identifiers_pct": 0,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 0,
-        "vendor_brand_pct": 33.3,
-        "product_type_pct": 30.6,
-        "useful_description_pct": 13.9,
+        "vendor_brand_pct": 10,
+        "product_type_pct": 10,
+        "useful_description_pct": 10,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 5.6
+        "descriptive_title_pct": 10
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
@@ -119,46 +61,132 @@
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-11-28T16:09:33.593Z",
+      "audited_at": "2026-11-29T16:14:03.526Z",
       "ok": true
     },
     {
-      "domain": "arcscrubs.com",
-      "store_name": "arcscrubs United States",
-      "origin": "https://arcscrubs.com",
-      "score": 35,
+      "domain": "igniafireplace.com",
+      "store_name": "IGNIA Fireplace United States",
+      "origin": "https://igniafireplace.com",
+      "score": 80,
       "sample": {
-        "products": 48,
-        "variants": 48,
+        "products": 30,
+        "variants": 87,
         "product_limit": 50,
         "variant_limit": 100
       },
       "coverage": {
-        "identifiers_pct": 4.2,
+        "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 4.2,
+        "sku_mpn_pct": 100,
         "vendor_brand_pct": 100,
         "product_type_pct": 100,
-        "useful_description_pct": 0,
+        "useful_description_pct": 100,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 93.8
+        "descriptive_title_pct": 100
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-11-29T16:14:04.730Z",
+      "ok": true
+    },
+    {
+      "domain": "ihlicka-atelier.com",
+      "store_name": "Ihlička Ateliér Slovakia",
+      "origin": "https://ihlicka-atelier.com",
+      "score": 28,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 0,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 0,
+        "vendor_brand_pct": 50,
+        "product_type_pct": 50,
+        "useful_description_pct": 50,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 50
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-11-28T16:09:33.964Z",
+      "audited_at": "2026-11-29T16:14:05.125Z",
       "ok": true
     },
     {
-      "domain": "arkenlow.com",
-      "store_name": "arkenlow United States",
-      "origin": "https://arkenlow.com",
+      "domain": "iii3exp.com",
+      "store_name": "III3EXP United States",
+      "origin": "https://iii3exp.com",
+      "score": 67,
+      "sample": {
+        "products": 26,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 96.2,
+        "product_type_pct": 0,
+        "useful_description_pct": 96.2,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 84.6
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
+      ],
+      "audited_at": "2026-11-29T16:14:05.568Z",
+      "ok": true
+    },
+    {
+      "domain": "iqtechbloom.com",
+      "store_name": "IQTechBloom United States",
+      "origin": "https://iqtechbloom.com",
       "score": 45,
       "sample": {
-        "products": 20,
-        "variants": 20,
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 0,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 0,
+        "vendor_brand_pct": 86,
+        "product_type_pct": 86,
+        "useful_description_pct": 84,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 68
+      },
+      "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate vendor/brand consistently across the catalog.",
+        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
+      ],
+      "audited_at": "2026-11-29T16:14:06.034Z",
+      "ok": true
+    },
+    {
+      "domain": "itsprettypreloved.com",
+      "store_name": "pretty preloved Australia",
+      "origin": "https://itsprettypreloved.com",
+      "score": 40,
+      "sample": {
+        "products": 49,
+        "variants": 49,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -168,51 +196,24 @@
         "sku_mpn_pct": 0,
         "vendor_brand_pct": 100,
         "product_type_pct": 0,
-        "useful_description_pct": 100,
+        "useful_description_pct": 98,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
+        "descriptive_title_pct": 49
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
+        "Populate product type/category consistently to strengthen product classification.",
+        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
       ],
-      "audited_at": "2026-11-28T16:09:34.341Z",
+      "audited_at": "2026-11-29T16:14:06.462Z",
       "ok": true
     },
     {
-      "domain": "artemis882.com",
-      "store_name": "Artemis882 United States",
-      "origin": "https://artemis882.com",
-      "score": 55,
-      "sample": {
-        "products": 37,
-        "variants": 37,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 5.4,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 5.4,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 86.5,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-11-28T16:09:34.731Z",
-      "ok": true
-    },
-    {
-      "domain": "artandprintco.com",
-      "store_name": "The Vintage Art & Print Co. Plymouth United Kingdom",
-      "origin": "https://artandprintco.com",
-      "score": 61,
+      "domain": "jerry07.com",
+      "store_name": "JERRY United States",
+      "origin": "https://jerry07.com",
+      "score": 54,
       "sample": {
         "products": 50,
         "variants": 100,
@@ -223,73 +224,77 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 90,
-        "product_type_pct": 0,
-        "useful_description_pct": 68,
+        "vendor_brand_pct": 54,
+        "product_type_pct": 54,
+        "useful_description_pct": 54,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 90
+        "descriptive_title_pct": 46
       },
       "recommendations": [
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-11-28T16:09:35.191Z",
+      "audited_at": "2026-11-29T16:14:06.989Z",
       "ok": true
     },
     {
-      "domain": "arihantautomotives.com",
-      "store_name": "Arihant Automotives India",
-      "origin": "https://arihantautomotives.com",
-      "score": 70,
+      "domain": "jewelrysansaru.com",
+      "store_name": "San Saru United States",
+      "origin": "https://jewelrysansaru.com",
+      "score": 30,
       "sample": {
         "products": 50,
-        "variants": 50,
+        "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
       },
       "coverage": {
-        "identifiers_pct": 100,
+        "identifiers_pct": 0,
         "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
+        "sku_mpn_pct": 0,
+        "vendor_brand_pct": 64,
+        "product_type_pct": 60,
+        "useful_description_pct": 60,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 26
+      },
+      "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
+      ],
+      "audited_at": "2026-11-29T16:14:07.323Z",
+      "ok": true
+    },
+    {
+      "domain": "jeneticsfitness.com",
+      "store_name": "Jenetics - Built, not born Austria",
+      "origin": "https://jeneticsfitness.com",
+      "score": 55,
+      "sample": {
+        "products": 12,
+        "variants": 12,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 0,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 0,
         "vendor_brand_pct": 100,
-        "product_type_pct": 0,
+        "product_type_pct": 100,
         "useful_description_pct": 100,
         "image_alt_text_pct": 0,
         "descriptive_title_pct": 100
       },
       "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-11-28T16:09:35.601Z",
-      "ok": true
-    },
-    {
-      "domain": "arqenist.com",
-      "store_name": "Arqenist Hong Kong",
-      "origin": "https://arqenist.com",
-      "score": 79,
-      "sample": {
-        "products": 14,
-        "variants": 14,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 92.9
-      },
-      "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
       ],
-      "audited_at": "2026-11-28T16:09:35.951Z",
+      "audited_at": "2026-11-29T16:14:07.646Z",
       "ok": true
     }
   ]
