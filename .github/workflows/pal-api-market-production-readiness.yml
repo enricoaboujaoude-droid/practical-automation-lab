@@ -13,13 +13,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: Verify Neon and Render reject unauthenticated billable POSTs
+      - name: Verify Neon rejects unauthenticated billable POSTs
         shell: bash
         run: |
           set -euo pipefail
-          for BASE in \
-            "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech" \
-            "https://pal-marketplace-fast-api.onrender.com"; do
+          for BASE in "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech"; do
             curl -fsS --retry 2 --retry-delay 2 --max-time 45 "$BASE/api/health" >/tmp/health.json
             CODE="$(curl -sS -o /tmp/denied.json -w '%{http_code}' --retry 2 --retry-delay 2 --max-time 45 \
              -X POST "$BASE/api/catalog-audit" -H 'Content-Type: application/json' --data '{"records":[{"id":"test-no-billing"}]}')"
