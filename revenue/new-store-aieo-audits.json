@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T20:13:11.335Z",
-  "source_queue_created": "2026-11-30T20:13:03.364Z",
+  "generated_at": "2026-12-02T04:26:51.545Z",
+  "source_queue_created": "2026-12-02T04:26:28.457Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
@@ -8,43 +8,13 @@
   "passed": 10,
   "results": [
     {
-      "domain": "5minplan.com",
-      "store_name": "5 Minute Plan United States",
-      "origin": "https://5minplan.com",
-      "score": 63,
+      "domain": "gexnora.com",
+      "store_name": "gexnora United States",
+      "origin": "https://gexnora.com",
+      "score": 76,
       "sample": {
-        "products": 13,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 98,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 98,
-        "vendor_brand_pct": 69.2,
-        "product_type_pct": 69.2,
-        "useful_description_pct": 69.2,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 69.2
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-11-30T20:13:04.565Z",
-      "ok": true
-    },
-    {
-      "domain": "acquariologia.com",
-      "store_name": "acquariologia.com Italy",
-      "origin": "https://acquariologia.com",
-      "score": 80,
-      "sample": {
-        "products": 50,
-        "variants": 50,
+        "products": 12,
+        "variants": 26,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -53,136 +23,23 @@
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
         "vendor_brand_pct": 100,
-        "product_type_pct": 100,
+        "product_type_pct": 91.7,
         "useful_description_pct": 100,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 98
+        "descriptive_title_pct": 66.7
       },
       "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-11-30T20:13:05.084Z",
-      "ok": true
-    },
-    {
-      "domain": "adarcollective.com",
-      "store_name": "ADAR - Another Day Another Rep APPAREL United States",
-      "origin": "https://adarcollective.com",
-      "score": 70,
-      "sample": {
-        "products": 13,
-        "variants": 68,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 0,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-11-30T20:13:05.590Z",
-      "ok": true
-    },
-    {
-      "domain": "adoramilano.com",
-      "store_name": "ADORA MILANO Italy",
-      "origin": "https://adoramilano.com",
-      "score": 33,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 20,
-        "product_type_pct": 12,
-        "useful_description_pct": 8,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 20
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-11-30T20:13:06.694Z",
-      "ok": true
-    },
-    {
-      "domain": "afystore.com",
-      "store_name": "AFY STORE Turkey",
-      "origin": "https://afystore.com",
-      "score": 80,
-      "sample": {
-        "products": 50,
-        "variants": 50,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-11-30T20:13:07.187Z",
-      "ok": true
-    },
-    {
-      "domain": "aktivshelf.com",
-      "store_name": "AktivShelf United States",
-      "origin": "https://aktivshelf.com",
-      "score": 58,
-      "sample": {
-        "products": 13,
-        "variants": 13,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 23.1,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 23.1,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 76.9
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
       ],
-      "audited_at": "2026-11-30T20:13:07.834Z",
+      "audited_at": "2026-12-02T04:26:32.096Z",
       "ok": true
     },
     {
-      "domain": "aliensdesign.com",
-      "store_name": "Aliensdesign United States",
-      "origin": "https://aliensdesign.com",
-      "score": 26,
+      "domain": "uvnoria.com",
+      "store_name": "uvnoria United States",
+      "origin": "https://uvnoria.com",
+      "score": 45,
       "sample": {
         "products": 50,
         "variants": 100,
@@ -193,11 +50,11 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 2,
-        "product_type_pct": 2,
-        "useful_description_pct": 2,
+        "vendor_brand_pct": 38,
+        "product_type_pct": 32,
+        "useful_description_pct": 38,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 2
+        "descriptive_title_pct": 38
       },
       "recommendations": [
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
@@ -205,14 +62,14 @@
         "Populate product type/category consistently to strengthen product classification.",
         "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-11-30T20:13:09.142Z",
+      "audited_at": "2026-12-02T04:26:35.864Z",
       "ok": true
     },
     {
-      "domain": "alexanderprints.com",
-      "store_name": "Alexander Calder prints United States",
-      "origin": "https://alexanderprints.com",
-      "score": 36,
+      "domain": "ovqeria.com",
+      "store_name": "ovqeria United States",
+      "origin": "https://ovqeria.com",
+      "score": 62,
       "sample": {
         "products": 50,
         "variants": 100,
@@ -223,11 +80,11 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 20,
-        "product_type_pct": 20,
-        "useful_description_pct": 20,
+        "vendor_brand_pct": 76,
+        "product_type_pct": 34,
+        "useful_description_pct": 74,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 20
+        "descriptive_title_pct": 76
       },
       "recommendations": [
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
@@ -235,17 +92,132 @@
         "Populate product type/category consistently to strengthen product classification.",
         "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-11-30T20:13:10.490Z",
+      "audited_at": "2026-12-02T04:26:39.674Z",
       "ok": true
     },
     {
-      "domain": "alkimapharma.com",
-      "store_name": "Alkima Pharma Mexico",
-      "origin": "https://alkimapharma.com",
-      "score": 18,
+      "domain": "ruxnora.com",
+      "store_name": "ruxnora United States",
+      "origin": "https://ruxnora.com",
+      "score": 78,
       "sample": {
         "products": 50,
-        "variants": 50,
+        "variants": 52,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 98,
+        "useful_description_pct": 98,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 90
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-02T04:26:43.006Z",
+      "ok": true
+    },
+    {
+      "domain": "tazqelo.com",
+      "store_name": "tazqelo United States",
+      "origin": "https://tazqelo.com",
+      "score": 28,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 6,
+        "product_type_pct": 4,
+        "useful_description_pct": 6,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 6
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-02T04:26:46.477Z",
+      "ok": true
+    },
+    {
+      "domain": "daznelo.com",
+      "store_name": "daznelo United States",
+      "origin": "https://daznelo.com",
+      "score": 73,
+      "sample": {
+        "products": 50,
+        "variants": 64,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 98,
+        "useful_description_pct": 70,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 90
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-02T04:26:49.907Z",
+      "ok": true
+    },
+    {
+      "domain": "5starboutique.com",
+      "store_name": "5 Star Boutique United States",
+      "origin": "https://5starboutique.com",
+      "score": 37,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 26,
+        "product_type_pct": 0,
+        "useful_description_pct": 26,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 26
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-02T04:26:50.314Z",
+      "ok": true
+    },
+    {
+      "domain": "911agcentrodeespacioscoworking.com",
+      "store_name": "911 AG Centro de espacios coworking Mexico",
+      "origin": "https://911agcentrodeespacioscoworking.com",
+      "score": 45,
+      "sample": {
+        "products": 45,
+        "variants": 45,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -254,38 +226,8 @@
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 0,
         "vendor_brand_pct": 100,
-        "product_type_pct": 28,
-        "useful_description_pct": 0,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 6
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-11-30T20:13:10.792Z",
-      "ok": true
-    },
-    {
-      "domain": "allseasongoodies.com",
-      "store_name": "All Season Goodies United States",
-      "origin": "https://allseasongoodies.com",
-      "score": 47,
-      "sample": {
-        "products": 50,
-        "variants": 88,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 5.7,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 5.7,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 12,
-        "useful_description_pct": 98,
+        "product_type_pct": 2.2,
+        "useful_description_pct": 100,
         "image_alt_text_pct": 0,
         "descriptive_title_pct": 100
       },
@@ -294,7 +236,64 @@
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-11-30T20:13:11.265Z",
+      "audited_at": "2026-12-02T04:26:50.660Z",
+      "ok": true
+    },
+    {
+      "domain": "aaronmadison.com",
+      "store_name": "Aaron Madison United States",
+      "origin": "https://aaronmadison.com",
+      "score": 77,
+      "sample": {
+        "products": 50,
+        "variants": 51,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 82,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 88
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-02T04:26:50.977Z",
+      "ok": true
+    },
+    {
+      "domain": "achadolar.com",
+      "store_name": "Achadolar Portugal",
+      "origin": "https://achadolar.com",
+      "score": 59,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 62,
+        "product_type_pct": 62,
+        "useful_description_pct": 62,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 62
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-02T04:26:51.471Z",
       "ok": true
     }
   ]
