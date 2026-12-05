@@ -1,50 +1,20 @@
 {
-  "generated_at": "2026-12-04T15:55:59.596Z",
-  "source_queue_created": "2026-12-04T15:55:53.977Z",
+  "generated_at": "2026-12-05T16:20:43.160Z",
+  "source_queue_created": "2026-12-05T16:20:37.914Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
-  "attempted": 10,
-  "passed": 10,
+  "attempted": 7,
+  "passed": 7,
   "results": [
     {
-      "domain": "frontlinehi.com",
-      "store_name": "Frontline Hi United States",
-      "origin": "https://frontlinehi.com",
-      "score": 35,
-      "sample": {
-        "products": 33,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 18.2,
-        "product_type_pct": 18.2,
-        "useful_description_pct": 18.2,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 18.2
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-04T15:55:55.177Z",
-      "ok": true
-    },
-    {
-      "domain": "frsofbuddy.com",
-      "store_name": "Frost Buddy United States",
-      "origin": "https://frsofbuddy.com",
-      "score": 76,
+      "domain": "jovelra.com",
+      "store_name": "JOVELRA United States",
+      "origin": "https://jovelra.com",
+      "score": 55,
       "sample": {
         "products": 50,
-        "variants": 50,
+        "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -52,143 +22,57 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
+        "vendor_brand_pct": 54,
+        "product_type_pct": 54,
+        "useful_description_pct": 54,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 54
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-05T16:20:39.247Z",
+      "ok": true
+    },
+    {
+      "domain": "kamadocomplexparts.com",
+      "store_name": "Kamado Complex United States",
+      "origin": "https://kamadocomplexparts.com",
+      "score": 49,
+      "sample": {
+        "products": 19,
+        "variants": 19,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 5.3,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 5.3,
         "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 88,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 86
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-04T15:55:55.734Z",
-      "ok": true
-    },
-    {
-      "domain": "furkidsincshop.com",
-      "store_name": "Furkids Inc Tampa United States",
-      "origin": "https://furkidsincshop.com",
-      "score": 42,
-      "sample": {
-        "products": 13,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 38.5,
-        "product_type_pct": 0,
-        "useful_description_pct": 38.5,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 38.5
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-04T15:55:56.189Z",
-      "ok": true
-    },
-    {
-      "domain": "futureyoustudios.com",
-      "store_name": "FUTURE YOU STUDIOS © United States",
-      "origin": "https://futureyoustudios.com",
-      "score": 30,
-      "sample": {
-        "products": 27,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 18.5,
-        "product_type_pct": 0,
-        "useful_description_pct": 7.4,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 3.7
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-04T15:55:56.647Z",
-      "ok": true
-    },
-    {
-      "domain": "fullyhisbereanthreads.com",
-      "store_name": "FULLY HIS United States",
-      "origin": "https://fullyhisbereanthreads.com",
-      "score": 35,
-      "sample": {
-        "products": 21,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 19,
-        "product_type_pct": 19,
-        "useful_description_pct": 19,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 19
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-04T15:55:57.228Z",
-      "ok": true
-    },
-    {
-      "domain": "furbishpoke.com",
-      "store_name": "FurbishPoke United States",
-      "origin": "https://furbishpoke.com",
-      "score": 72,
-      "sample": {
-        "products": 26,
-        "variants": 57,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 15.4,
-        "useful_description_pct": 100,
+        "product_type_pct": 42.1,
+        "useful_description_pct": 94.7,
         "image_alt_text_pct": 0,
         "descriptive_title_pct": 100
       },
       "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-04T15:55:57.710Z",
+      "audited_at": "2026-12-05T16:20:39.638Z",
       "ok": true
     },
     {
-      "domain": "furryfriendco.com",
-      "store_name": "Furry Friend Co United States",
-      "origin": "https://furryfriendco.com",
-      "score": 33,
+      "domain": "kairossworld.com",
+      "store_name": "Kairossworld United States",
+      "origin": "https://kairossworld.com",
+      "score": 35,
       "sample": {
-        "products": 41,
+        "products": 17,
         "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
@@ -197,11 +81,11 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 19.5,
-        "product_type_pct": 0,
-        "useful_description_pct": 14.6,
+        "vendor_brand_pct": 17.6,
+        "product_type_pct": 17.6,
+        "useful_description_pct": 17.6,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 19.5
+        "descriptive_title_pct": 17.6
       },
       "recommendations": [
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
@@ -209,86 +93,29 @@
         "Populate product type/category consistently to strengthen product classification.",
         "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-12-04T15:55:58.072Z",
+      "audited_at": "2026-12-05T16:20:40.397Z",
       "ok": true
     },
     {
-      "domain": "gallegospets.com",
-      "store_name": "Gallegos Pet Shop United States",
-      "origin": "https://gallegospets.com",
-      "score": 78,
+      "domain": "katleiaapparel.com",
+      "store_name": "KATLEIA.APPAREL United States",
+      "origin": "https://katleiaapparel.com",
+      "score": 29,
       "sample": {
-        "products": 12,
-        "variants": 12,
+        "products": 14,
+        "variants": 39,
         "product_limit": 50,
         "variant_limit": 100
       },
       "coverage": {
-        "identifiers_pct": 100,
+        "identifiers_pct": 2.6,
         "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
+        "sku_mpn_pct": 2.6,
         "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 83.3
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-04T15:55:58.445Z",
-      "ok": true
-    },
-    {
-      "domain": "gadgetdriveus.com",
-      "store_name": "Featured Collection United States",
-      "origin": "https://gadgetdriveus.com",
-      "score": 57,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 72,
         "product_type_pct": 0,
-        "useful_description_pct": 70,
+        "useful_description_pct": 35.7,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 72
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-04T15:55:59.132Z",
-      "ok": true
-    },
-    {
-      "domain": "gadgetgartenco.com",
-      "store_name": "Gadgetgarten United States",
-      "origin": "https://gadgetgartenco.com",
-      "score": 17,
-      "sample": {
-        "products": 48,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 45.8,
-        "product_type_pct": 0,
-        "useful_description_pct": 45.8,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 10.4
+        "descriptive_title_pct": 57.1
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
@@ -296,7 +123,94 @@
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-04T15:55:59.524Z",
+      "audited_at": "2026-12-05T16:20:40.906Z",
+      "ok": true
+    },
+    {
+      "domain": "keepthedrip.com",
+      "store_name": "KEEP THE DRIP United States",
+      "origin": "https://keepthedrip.com",
+      "score": 50,
+      "sample": {
+        "products": 32,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 72,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 72,
+        "vendor_brand_pct": 68.8,
+        "product_type_pct": 68.8,
+        "useful_description_pct": 68.8,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 12.5
+      },
+      "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
+      ],
+      "audited_at": "2026-12-05T16:20:41.586Z",
+      "ok": true
+    },
+    {
+      "domain": "kefroz.com",
+      "store_name": "Kefroz United States",
+      "origin": "https://kefroz.com",
+      "score": 80,
+      "sample": {
+        "products": 13,
+        "variants": 59,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 100
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-05T16:20:42.449Z",
+      "ok": true
+    },
+    {
+      "domain": "kensurvival.com",
+      "store_name": "kensurvival United States",
+      "origin": "https://kensurvival.com",
+      "score": 43,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 40,
+        "product_type_pct": 0,
+        "useful_description_pct": 40,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 40
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-05T16:20:43.074Z",
       "ok": true
     }
   ]
