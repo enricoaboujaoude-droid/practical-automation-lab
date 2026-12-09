@@ -148,19 +148,19 @@
       "source": "revenue/base-usdc-ledger.json",
       "last_scanned_block": 67723991,
       "source_updated_at": "2026-12-08T13:06:24.465Z",
-      "imported_at": "2026-12-08T16:51:48.850Z"
+      "imported_at": "2026-12-09T02:43:59.017Z"
     },
     "arbitrum": {
-      "last_scanned_block": 531477106,
-      "scanned_from_block": 531447106,
-      "updated_at": "2026-12-08T16:52:16.919Z"
+      "last_scanned_block": 531599157,
+      "scanned_from_block": 531569157,
+      "updated_at": "2026-12-09T02:44:27.161Z"
     },
     "polygon": {
-      "last_scanned_block": 98695470,
-      "scanned_from_block": 98683470,
-      "updated_at": "2026-12-08T16:52:05.199Z"
+      "last_scanned_block": 98719156,
+      "scanned_from_block": 98707156,
+      "updated_at": "2026-12-09T02:44:15.175Z"
     }
   },
-  "updated_at": "2026-12-08T16:52:16.919Z",
+  "updated_at": "2026-12-09T02:44:27.161Z",
   "scan_errors": []
 }
