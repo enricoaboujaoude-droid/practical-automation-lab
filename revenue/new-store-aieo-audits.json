@@ -1,17 +1,77 @@
 {
-  "generated_at": "2026-12-12T23:04:22.234Z",
-  "source_queue_created": "2026-12-12T23:04:17.158Z",
+  "generated_at": "2026-12-13T22:50:17.529Z",
+  "source_queue_created": "2026-12-13T22:50:12.826Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
-  "attempted": 10,
-  "passed": 10,
+  "attempted": 6,
+  "passed": 6,
   "results": [
     {
-      "domain": "moodusa.co",
-      "store_name": "Mood USA Colombia",
-      "origin": "https://moodusa.co",
-      "score": 55,
+      "domain": "activesilhouette.co",
+      "store_name": "ActiveSilhouette United States",
+      "origin": "https://activesilhouette.co",
+      "score": 31,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 10,
+        "product_type_pct": 10,
+        "useful_description_pct": 10,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 10
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-13T22:50:14.503Z",
+      "ok": true
+    },
+    {
+      "domain": "aero-ins.us",
+      "store_name": "aero-ins United States",
+      "origin": "https://aero-ins.us",
+      "score": 39,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 26,
+        "product_type_pct": 26,
+        "useful_description_pct": 26,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 26
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-13T22:50:15.243Z",
+      "ok": true
+    },
+    {
+      "domain": "ajaccio-boisdechauffage.eu",
+      "store_name": "Ajaccio Bois de Chauffage France",
+      "origin": "https://ajaccio-boisdechauffage.eu",
+      "score": 80,
       "sample": {
         "products": 50,
         "variants": 50,
@@ -19,121 +79,6 @@
         "variant_limit": 100
       },
       "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-12T23:04:18.188Z",
-      "ok": true
-    },
-    {
-      "domain": "morvynte.us",
-      "store_name": "Morvynte United States",
-      "origin": "https://morvynte.us",
-      "score": 77,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 94,
-        "product_type_pct": 94,
-        "useful_description_pct": 94,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 94
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-12T23:04:18.705Z",
-      "ok": true
-    },
-    {
-      "domain": "morenvex.us",
-      "store_name": "Morenvex United States",
-      "origin": "https://morenvex.us",
-      "score": 42,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 30,
-        "product_type_pct": 30,
-        "useful_description_pct": 30,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 30
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-12T23:04:19.068Z",
-      "ok": true
-    },
-    {
-      "domain": "morvel.co.uk",
-      "store_name": "Morvel United States",
-      "origin": "https://morvel.co.uk",
-      "score": 34,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 16,
-        "product_type_pct": 16,
-        "useful_description_pct": 16,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 14
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-12T23:04:19.491Z",
-      "ok": true
-    },
-    {
-      "domain": "motiro.es",
-      "store_name": "MOTIRO Spain",
-      "origin": "https://motiro.es",
-      "score": 80,
-      "sample": {
-        "products": 50,
-        "variants": 80,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
@@ -146,99 +91,16 @@
       "recommendations": [
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
       ],
-      "audited_at": "2026-12-12T23:04:20.071Z",
+      "audited_at": "2026-12-13T22:50:15.802Z",
       "ok": true
     },
     {
-      "domain": "mrandmrsfragrances.co.uk",
-      "store_name": "Mr & Mrs Fragrance United Kingdom",
-      "origin": "https://mrandmrsfragrances.co.uk",
-      "score": 80,
+      "domain": "amouraa.co",
+      "store_name": "amouraa United States",
+      "origin": "https://amouraa.co",
+      "score": 65,
       "sample": {
-        "products": 14,
-        "variants": 15,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-12T23:04:20.656Z",
-      "ok": true
-    },
-    {
-      "domain": "moventstore.es",
-      "store_name": "Movent Store Portugal",
-      "origin": "https://moventstore.es",
-      "score": 66,
-      "sample": {
-        "products": 23,
-        "variants": 42,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 0,
-        "useful_description_pct": 82.6,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 95.7
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-12T23:04:21.089Z",
-      "ok": true
-    },
-    {
-      "domain": "mueblaria.es",
-      "store_name": "Mueblaria Spain",
-      "origin": "https://mueblaria.es",
-      "score": 70,
-      "sample": {
-        "products": 37,
-        "variants": 37,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 0,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-12T23:04:21.511Z",
-      "ok": true
-    },
-    {
-      "domain": "mueblazos.es",
-      "store_name": "Mueblazos Spain",
-      "origin": "https://mueblazos.es",
-      "score": 40,
-      "sample": {
-        "products": 22,
+        "products": 25,
         "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
@@ -247,11 +109,11 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 27.3,
-        "product_type_pct": 27.3,
-        "useful_description_pct": 27.3,
+        "vendor_brand_pct": 72,
+        "product_type_pct": 72,
+        "useful_description_pct": 72,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 22.7
+        "descriptive_title_pct": 72
       },
       "recommendations": [
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
@@ -259,37 +121,67 @@
         "Populate product type/category consistently to strengthen product classification.",
         "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-12-12T23:04:21.890Z",
+      "audited_at": "2026-12-13T22:50:16.323Z",
       "ok": true
     },
     {
-      "domain": "mwrs.ca",
-      "store_name": "Most Wanted Raw Supply Canada",
-      "origin": "https://mwrs.ca",
-      "score": 40,
+      "domain": "analyticservicesllc.us",
+      "store_name": "analyticservicesllc United States",
+      "origin": "https://analyticservicesllc.us",
+      "score": 30,
       "sample": {
-        "products": 26,
-        "variants": 69,
+        "products": 50,
+        "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
       },
       "coverage": {
-        "identifiers_pct": 2.9,
+        "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 2.9,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 46.2,
-        "useful_description_pct": 69.2,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 10,
+        "product_type_pct": 4,
+        "useful_description_pct": 10,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 57.7
+        "descriptive_title_pct": 10
       },
       "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-12-12T23:04:22.164Z",
+      "audited_at": "2026-12-13T22:50:16.910Z",
+      "ok": true
+    },
+    {
+      "domain": "argensnack.us",
+      "store_name": "argensnack United States",
+      "origin": "https://argensnack.us",
+      "score": 28,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 6,
+        "product_type_pct": 2,
+        "useful_description_pct": 6,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 6
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-13T22:50:17.448Z",
       "ok": true
     }
   ]
