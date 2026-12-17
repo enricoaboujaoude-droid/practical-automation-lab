@@ -1,8 +1,8 @@
 {
   "payout_address": "0x02d1dae81eaddded344eee43c6f31a8e166432bf",
-  "checked_at": "2026-12-16T21:53:48.604Z",
+  "checked_at": "2026-12-17T02:44:08.090Z",
   "source": "revenue/usdc-multichain-ledger.json",
-  "source_updated_at": "2026-12-16T21:50:00.876Z",
+  "source_updated_at": "2026-12-17T02:32:39.903Z",
   "chains_checked": [
     "polygon",
     "arbitrum"
