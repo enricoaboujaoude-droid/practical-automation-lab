@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T14:19:21.630Z",
-  "source_queue_created": "2026-12-17T14:19:12.489Z",
+  "generated_at": "2026-12-18T13:49:55.553Z",
+  "source_queue_created": "2026-12-18T13:49:48.345Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
@@ -8,70 +8,13 @@
   "passed": 10,
   "results": [
     {
-      "domain": "lenvack.com",
-      "store_name": "Lcjwdhl United States",
-      "origin": "https://lenvack.com",
-      "score": 63,
-      "sample": {
-        "products": 13,
-        "variants": 60,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 80,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 80,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 0,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 84.6
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-17T14:19:13.795Z",
-      "ok": true
-    },
-    {
-      "domain": "lenvuzo.com",
-      "store_name": "lenvuzo United States",
-      "origin": "https://lenvuzo.com",
-      "score": 69,
-      "sample": {
-        "products": 27,
-        "variants": 89,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 0,
-        "useful_description_pct": 96.3,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 96.3
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-17T14:19:17.156Z",
-      "ok": true
-    },
-    {
-      "domain": "leozave.com",
-      "store_name": "leozave United States",
-      "origin": "https://leozave.com",
-      "score": 55,
+      "domain": "uskich.shop",
+      "store_name": "Uskich United States",
+      "origin": "https://uskich.shop",
+      "score": 45,
       "sample": {
         "products": 12,
-        "variants": 27,
+        "variants": 28,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -80,109 +23,55 @@
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 0,
         "vendor_brand_pct": 100,
-        "product_type_pct": 100,
+        "product_type_pct": 0,
         "useful_description_pct": 100,
         "image_alt_text_pct": 0,
         "descriptive_title_pct": 100
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-17T14:19:18.225Z",
-      "ok": true
-    },
-    {
-      "domain": "lerefuge-fur.com",
-      "store_name": "Le Refuge United States",
-      "origin": "https://lerefuge-fur.com",
-      "score": 55,
-      "sample": {
-        "products": 21,
-        "variants": 21,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 95.2
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-17T14:19:18.565Z",
-      "ok": true
-    },
-    {
-      "domain": "leroyjacks.com",
-      "store_name": "LeRoy Jacks United States",
-      "origin": "https://leroyjacks.com",
-      "score": 63,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 72,
-        "product_type_pct": 72,
-        "useful_description_pct": 72,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 56
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
+        "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-17T14:19:19.244Z",
+      "audited_at": "2026-12-18T13:49:49.442Z",
       "ok": true
     },
     {
-      "domain": "liadoorhangers.com",
-      "store_name": "LIA Door Hangers By Saeny Baldini United States",
-      "origin": "https://liadoorhangers.com",
-      "score": 80,
-      "sample": {
-        "products": 50,
-        "variants": 50,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-17T14:19:19.563Z",
-      "ok": true
-    },
-    {
-      "domain": "lillivelle.com",
-      "store_name": "Lillivelle Switzerland",
-      "origin": "https://lillivelle.com",
+      "domain": "veloraonline.life",
+      "store_name": "VELORA STORE United States",
+      "origin": "https://veloraonline.life",
       "score": 32,
       "sample": {
+        "products": 39,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 12.8,
+        "product_type_pct": 12.8,
+        "useful_description_pct": 12.8,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 12.8
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-18T13:49:50.079Z",
+      "ok": true
+    },
+    {
+      "domain": "forgeformfitness.shop",
+      "store_name": "FORGEFORM FITNESS Store United States",
+      "origin": "https://forgeformfitness.shop",
+      "score": 38,
+      "sample": {
         "products": 50,
         "variants": 100,
         "product_limit": 50,
@@ -192,11 +81,11 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 16,
-        "product_type_pct": 0,
-        "useful_description_pct": 16,
+        "vendor_brand_pct": 24,
+        "product_type_pct": 24,
+        "useful_description_pct": 24,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 16
+        "descriptive_title_pct": 24
       },
       "recommendations": [
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
@@ -204,17 +93,74 @@
         "Populate product type/category consistently to strengthen product classification.",
         "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-12-17T14:19:20.303Z",
+      "audited_at": "2026-12-18T13:49:51.149Z",
       "ok": true
     },
     {
-      "domain": "lillotlv.com",
-      "store_name": "LILLO TLV Israel",
-      "origin": "https://lillotlv.com",
-      "score": 55,
+      "domain": "fieldandramble.shop",
+      "store_name": "Field & Ramble · Field & Ramble United Kingdom",
+      "origin": "https://fieldandramble.shop",
+      "score": 80,
+      "sample": {
+        "products": 48,
+        "variants": 48,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 97.9
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-18T13:49:51.774Z",
+      "ok": true
+    },
+    {
+      "domain": "alleyoopjersey.shop",
+      "store_name": "NBA Jerseys Online United States",
+      "origin": "https://alleyoopjersey.shop",
+      "score": 42,
       "sample": {
         "products": 50,
-        "variants": 89,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 30,
+        "product_type_pct": 30,
+        "useful_description_pct": 30,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 30
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-18T13:49:52.399Z",
+      "ok": true
+    },
+    {
+      "domain": "drmelaxiin.shop",
+      "store_name": "Dr.Melaxin United States",
+      "origin": "https://drmelaxiin.shop",
+      "score": 27,
+      "sample": {
+        "products": 22,
+        "variants": 23,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -223,23 +169,25 @@
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 0,
         "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
+        "product_type_pct": 0,
+        "useful_description_pct": 9.1,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 96
+        "descriptive_title_pct": 100
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-17T14:19:20.599Z",
+      "audited_at": "2026-12-18T13:49:52.976Z",
       "ok": true
     },
     {
-      "domain": "linhanobreportugal.com",
-      "store_name": "Linha Nobre Portugal",
-      "origin": "https://linhanobreportugal.com",
-      "score": 6,
+      "domain": "modedistricto.shop",
+      "store_name": "Mode District United States",
+      "origin": "https://modedistricto.shop",
+      "score": 9,
       "sample": {
         "products": 50,
         "variants": 100,
@@ -250,11 +198,11 @@
         "identifiers_pct": 0,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 0,
-        "vendor_brand_pct": 12,
-        "product_type_pct": 10,
-        "useful_description_pct": 12,
+        "vendor_brand_pct": 16,
+        "product_type_pct": 16,
+        "useful_description_pct": 16,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 12
+        "descriptive_title_pct": 14
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
@@ -262,37 +210,94 @@
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-17T14:19:21.096Z",
+      "audited_at": "2026-12-18T13:49:53.505Z",
       "ok": true
     },
     {
-      "domain": "linoue.com",
-      "store_name": "Linoue France",
-      "origin": "https://linoue.com",
-      "score": 3,
+      "domain": "wareslo.shop",
+      "store_name": "Wareslo United States",
+      "origin": "https://wareslo.shop",
+      "score": 27,
       "sample": {
-        "products": 16,
+        "products": 50,
         "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
       },
       "coverage": {
-        "identifiers_pct": 0,
+        "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 6.3,
-        "product_type_pct": 6.3,
-        "useful_description_pct": 6.3,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 4,
+        "product_type_pct": 4,
+        "useful_description_pct": 4,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 6.3
+        "descriptive_title_pct": 2
       },
       "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-12-17T14:19:21.569Z",
+      "audited_at": "2026-12-18T13:49:54.451Z",
+      "ok": true
+    },
+    {
+      "domain": "nookandtuck.shop",
+      "store_name": "Nook & Tuck United Kingdom",
+      "origin": "https://nookandtuck.shop",
+      "score": 78,
+      "sample": {
+        "products": 48,
+        "variants": 48,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 81.3
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-18T13:49:54.974Z",
+      "ok": true
+    },
+    {
+      "domain": "godsvision.shop",
+      "store_name": "God&#x27;s Vision United States",
+      "origin": "https://godsvision.shop",
+      "score": 36,
+      "sample": {
+        "products": 26,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 23.1,
+        "product_type_pct": 3.8,
+        "useful_description_pct": 23.1,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 23.1
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-18T13:49:55.402Z",
       "ok": true
     }
   ]
