@@ -96,8 +96,8 @@
     }
   ],
   "total_usdc": 0.18,
-  "last_scanned_block": 72350241,
-  "updated_at": "2026-12-19T06:07:16.061Z",
+  "last_scanned_block": 72456142,
+  "updated_at": "2026-12-19T12:00:15.728Z",
   "last_scan_source": "base_rpc_logs",
   "last_scan_error": null
 }
