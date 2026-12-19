@@ -146,21 +146,21 @@
   "checkpoints": {
     "base": {
       "source": "revenue/base-usdc-ledger.json",
-      "last_scanned_block": 72247957,
-      "source_updated_at": "2026-12-19T00:26:19.014Z",
-      "imported_at": "2026-12-19T00:39:32.381Z"
+      "last_scanned_block": 72350241,
+      "source_updated_at": "2026-12-19T06:07:16.061Z",
+      "imported_at": "2026-12-19T06:26:46.934Z"
     },
     "arbitrum": {
-      "last_scanned_block": 534624025,
-      "scanned_from_block": 534594025,
-      "updated_at": "2026-12-19T00:39:58.706Z"
+      "last_scanned_block": 534695192,
+      "scanned_from_block": 534665192,
+      "updated_at": "2026-12-19T06:27:19.024Z"
     },
     "polygon": {
-      "last_scanned_block": 99290167,
-      "scanned_from_block": 99278167,
-      "updated_at": "2026-12-19T00:39:46.746Z"
+      "last_scanned_block": 99304056,
+      "scanned_from_block": 99292056,
+      "updated_at": "2026-12-19T06:27:06.577Z"
     }
   },
-  "updated_at": "2026-12-19T00:39:58.706Z",
+  "updated_at": "2026-12-19T06:27:19.025Z",
   "scan_errors": []
 }
