@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T13:13:25.526Z",
-  "source_queue_created": "2026-12-19T13:13:19.502Z",
+  "generated_at": "2026-12-20T13:16:31.480Z",
+  "source_queue_created": "2026-12-20T13:16:29.112Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
-  "attempted": 10,
-  "passed": 10,
+  "attempted": 3,
+  "passed": 3,
   "results": [
     {
-      "domain": "ubersappe.com",
-      "store_name": "Ubersappe France",
-      "origin": "https://ubersappe.com",
-      "score": 27,
+      "domain": "shoprangeoutdoors.com",
+      "store_name": "Range Outdoors United States",
+      "origin": "https://shoprangeoutdoors.com",
+      "score": 75,
       "sample": {
         "products": 50,
         "variants": 100,
@@ -22,287 +22,77 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 4,
-        "product_type_pct": 4,
-        "useful_description_pct": 4,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 4
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-19T13:13:20.543Z",
-      "ok": true
-    },
-    {
-      "domain": "unexpectedbirder.com",
-      "store_name": "Unexpected Birder United States",
-      "origin": "https://unexpectedbirder.com",
-      "score": 31,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 12,
-        "product_type_pct": 12,
-        "useful_description_pct": 12,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 10
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-19T13:13:21.326Z",
-      "ok": true
-    },
-    {
-      "domain": "unknowncreatorbrand.com",
-      "store_name": "UNKNOWN CREATOR United States",
-      "origin": "https://unknowncreatorbrand.com",
-      "score": 59,
-      "sample": {
-        "products": 21,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 76.2,
-        "product_type_pct": 0,
-        "useful_description_pct": 76.2,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 76.2
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-19T13:13:21.819Z",
-      "ok": true
-    },
-    {
-      "domain": "unnadenim.com",
-      "store_name": "Unna Denim Brazil",
-      "origin": "https://unnadenim.com",
-      "score": 38,
-      "sample": {
-        "products": 34,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 73.5,
-        "product_type_pct": 73.5,
-        "useful_description_pct": 67.6,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 64.7
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-19T13:13:22.329Z",
-      "ok": true
-    },
-    {
-      "domain": "unkksports.com",
-      "store_name": "UNKK Sports United States",
-      "origin": "https://unkksports.com",
-      "score": 44,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 34,
-        "product_type_pct": 34,
-        "useful_description_pct": 34,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 34
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-19T13:13:22.935Z",
-      "ok": true
-    },
-    {
-      "domain": "uoft200merch.com",
-      "store_name": "UofT200Merch Canada",
-      "origin": "https://uoft200merch.com",
-      "score": 30,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 4,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 4,
-        "vendor_brand_pct": 68,
-        "product_type_pct": 0,
-        "useful_description_pct": 68,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 56
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-19T13:13:23.439Z",
-      "ok": true
-    },
-    {
-      "domain": "unknownidentity-llc.com",
-      "store_name": "Unknown Identity LLC United States",
-      "origin": "https://unknownidentity-llc.com",
-      "score": 30,
-      "sample": {
-        "products": 20,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 10,
-        "product_type_pct": 0,
-        "useful_description_pct": 10,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 10
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-19T13:13:23.807Z",
-      "ok": true
-    },
-    {
-      "domain": "us-arcteryx.com",
-      "store_name": "ArcTeryx United States",
-      "origin": "https://us-arcteryx.com",
-      "score": 26,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 4,
-        "product_type_pct": 4,
-        "useful_description_pct": 0,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 2
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-19T13:13:24.639Z",
-      "ok": true
-    },
-    {
-      "domain": "usautoamp.com",
-      "store_name": "AutoAmp United States",
-      "origin": "https://usautoamp.com",
-      "score": 60,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 70,
-        "product_type_pct": 70,
-        "useful_description_pct": 70,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 38
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-19T13:13:25.101Z",
-      "ok": true
-    },
-    {
-      "domain": "usecigtrus.com",
-      "store_name": "Cigtrus Brazil",
-      "origin": "https://usecigtrus.com",
-      "score": 55,
-      "sample": {
-        "products": 24,
-        "variants": 56,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
         "vendor_brand_pct": 100,
-        "product_type_pct": 100,
+        "product_type_pct": 54,
         "useful_description_pct": 100,
         "image_alt_text_pct": 0,
         "descriptive_title_pct": 100
       },
       "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-19T13:13:25.472Z",
+      "audited_at": "2026-12-20T13:16:30.520Z",
+      "ok": true
+    },
+    {
+      "domain": "shopredrockapparel.com",
+      "store_name": "Red Rock Apparel United States",
+      "origin": "https://shopredrockapparel.com",
+      "score": 29,
+      "sample": {
+        "products": 42,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 0,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 0,
+        "vendor_brand_pct": 57.1,
+        "product_type_pct": 28.6,
+        "useful_description_pct": 57.1,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 57.1
+      },
+      "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
+      ],
+      "audited_at": "2026-12-20T13:16:31.081Z",
+      "ok": true
+    },
+    {
+      "domain": "shopsilversociety.com",
+      "store_name": "Silver Society United States",
+      "origin": "https://shopsilversociety.com",
+      "score": 44,
+      "sample": {
+        "products": 17,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 41.2,
+        "product_type_pct": 0,
+        "useful_description_pct": 41.2,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 41.2
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-20T13:16:31.425Z",
       "ok": true
     }
   ]
