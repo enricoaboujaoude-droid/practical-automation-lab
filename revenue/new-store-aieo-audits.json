@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-21T16:50:53.556Z",
-  "source_queue_created": "2026-12-21T16:50:46.795Z",
+  "generated_at": "2026-12-22T14:58:19.331Z",
+  "source_queue_created": "2026-12-22T14:58:16.658Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
-  "attempted": 10,
-  "passed": 10,
+  "attempted": 5,
+  "passed": 5,
   "results": [
     {
-      "domain": "strongphones.co.uk",
-      "store_name": "Strong Phones United States",
-      "origin": "https://strongphones.co.uk",
-      "score": 62,
+      "domain": "freonmart.com",
+      "store_name": "FreonMart United States",
+      "origin": "https://freonmart.com",
+      "score": 70,
       "sample": {
-        "products": 38,
-        "variants": 100,
+        "products": 27,
+        "variants": 27,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -22,110 +22,24 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 86.8,
+        "vendor_brand_pct": 100,
         "product_type_pct": 0,
-        "useful_description_pct": 76.3,
+        "useful_description_pct": 100,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 86.8
+        "descriptive_title_pct": 100
       },
       "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-21T16:50:48.538Z",
-      "ok": true
-    },
-    {
-      "domain": "surahome.us",
-      "store_name": "SuraHome United States",
-      "origin": "https://surahome.us",
-      "score": 49,
-      "sample": {
-        "products": 29,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 20,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 20,
-        "vendor_brand_pct": 79.3,
-        "product_type_pct": 79.3,
-        "useful_description_pct": 79.3,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 79.3
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-21T16:50:48.970Z",
+      "audited_at": "2026-12-22T14:58:17.746Z",
       "ok": true
     },
     {
-      "domain": "sylvander.us",
-      "store_name": "Sylvander United States",
-      "origin": "https://sylvander.us",
-      "score": 80,
-      "sample": {
-        "products": 50,
-        "variants": 50,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-21T16:50:49.379Z",
-      "ok": true
-    },
-    {
-      "domain": "tavellion.us",
-      "store_name": "Tavellion United States",
-      "origin": "https://tavellion.us",
-      "score": 80,
-      "sample": {
-        "products": 50,
-        "variants": 50,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 98,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-21T16:50:49.761Z",
-      "ok": true
-    },
-    {
-      "domain": "tavoreli.us",
-      "store_name": "Tavoreli United States",
-      "origin": "https://tavoreli.us",
-      "score": 40,
+      "domain": "garbry.com",
+      "store_name": "Garbry United States",
+      "origin": "https://garbry.com",
+      "score": 74,
       "sample": {
         "products": 50,
         "variants": 100,
@@ -136,111 +50,24 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 28,
-        "product_type_pct": 28,
-        "useful_description_pct": 28,
+        "vendor_brand_pct": 92,
+        "product_type_pct": 92,
+        "useful_description_pct": 92,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 28
+        "descriptive_title_pct": 72
       },
       "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-21T16:50:50.299Z",
-      "ok": true
-    },
-    {
-      "domain": "techniche.pk",
-      "store_name": "Techniche Pakistan",
-      "origin": "https://techniche.pk",
-      "score": 50,
-      "sample": {
-        "products": 50,
-        "variants": 81,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 54
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
       ],
-      "audited_at": "2026-12-21T16:50:50.971Z",
+      "audited_at": "2026-12-22T14:58:18.161Z",
       "ok": true
     },
     {
-      "domain": "tekzo.com.co",
-      "store_name": "Tekzo Colombia",
-      "origin": "https://tekzo.com.co",
-      "score": 79,
-      "sample": {
-        "products": 50,
-        "variants": 61,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 92
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-21T16:50:51.367Z",
-      "ok": true
-    },
-    {
-      "domain": "textilprimeconfeccao.com.br",
-      "store_name": "Têxtil Prime Brazil",
-      "origin": "https://textilprimeconfeccao.com.br",
-      "score": 45,
-      "sample": {
-        "products": 21,
-        "variants": 21,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 0,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-21T16:50:52.633Z",
-      "ok": true
-    },
-    {
-      "domain": "thechicfashioncollection.co",
-      "store_name": "thechicfashioncollection United States",
-      "origin": "https://thechicfashioncollection.co",
-      "score": 33,
+      "domain": "garciajoyeria.com",
+      "store_name": "García Joyeria Spain",
+      "origin": "https://garciajoyeria.com",
+      "score": 36,
       "sample": {
         "products": 50,
         "variants": 100,
@@ -248,14 +75,14 @@
         "variant_limit": 100
       },
       "coverage": {
-        "identifiers_pct": 0,
+        "identifiers_pct": 65,
         "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 60,
-        "product_type_pct": 60,
-        "useful_description_pct": 60,
+        "sku_mpn_pct": 65,
+        "vendor_brand_pct": 42,
+        "product_type_pct": 6,
+        "useful_description_pct": 42,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 60
+        "descriptive_title_pct": 42
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
@@ -263,17 +90,17 @@
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-21T16:50:53.014Z",
+      "audited_at": "2026-12-22T14:58:18.571Z",
       "ok": true
     },
     {
-      "domain": "thevelune.co",
-      "store_name": "The Velune Turkey",
-      "origin": "https://thevelune.co",
+      "domain": "gallardoperformancellc.com",
+      "store_name": "Gallardo Performance LLC United States",
+      "origin": "https://gallardoperformancellc.com",
       "score": 80,
       "sample": {
         "products": 50,
-        "variants": 58,
+        "variants": 50,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -290,7 +117,37 @@
       "recommendations": [
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
       ],
-      "audited_at": "2026-12-21T16:50:53.482Z",
+      "audited_at": "2026-12-22T14:58:18.873Z",
+      "ok": true
+    },
+    {
+      "domain": "gameofdupes.com",
+      "store_name": "Game of Dupes Australia",
+      "origin": "https://gameofdupes.com",
+      "score": 62,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 68,
+        "product_type_pct": 68,
+        "useful_description_pct": 68,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 68
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-22T14:58:19.184Z",
       "ok": true
     }
   ]
