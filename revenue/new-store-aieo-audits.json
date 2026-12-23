@@ -1,102 +1,16 @@
 {
-  "generated_at": "2026-12-22T14:58:19.331Z",
-  "source_queue_created": "2026-12-22T14:58:16.658Z",
+  "generated_at": "2026-12-23T14:52:09.064Z",
+  "source_queue_created": "2026-12-23T14:52:05.259Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
-  "attempted": 5,
-  "passed": 5,
+  "attempted": 7,
+  "passed": 7,
   "results": [
     {
-      "domain": "freonmart.com",
-      "store_name": "FreonMart United States",
-      "origin": "https://freonmart.com",
-      "score": 70,
-      "sample": {
-        "products": 27,
-        "variants": 27,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 0,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-22T14:58:17.746Z",
-      "ok": true
-    },
-    {
-      "domain": "garbry.com",
-      "store_name": "Garbry United States",
-      "origin": "https://garbry.com",
-      "score": 74,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 92,
-        "product_type_pct": 92,
-        "useful_description_pct": 92,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 72
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
-      ],
-      "audited_at": "2026-12-22T14:58:18.161Z",
-      "ok": true
-    },
-    {
-      "domain": "garciajoyeria.com",
-      "store_name": "García Joyeria Spain",
-      "origin": "https://garciajoyeria.com",
-      "score": 36,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 65,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 65,
-        "vendor_brand_pct": 42,
-        "product_type_pct": 6,
-        "useful_description_pct": 42,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 42
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-22T14:58:18.571Z",
-      "ok": true
-    },
-    {
-      "domain": "gallardoperformancellc.com",
-      "store_name": "Gallardo Performance LLC United States",
-      "origin": "https://gallardoperformancellc.com",
+      "domain": "shopelitepaws.com",
+      "store_name": "Elite Paws United States",
+      "origin": "https://shopelitepaws.com",
       "score": 80,
       "sample": {
         "products": 50,
@@ -117,14 +31,71 @@
       "recommendations": [
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
       ],
-      "audited_at": "2026-12-22T14:58:18.873Z",
+      "audited_at": "2026-12-23T14:52:06.400Z",
       "ok": true
     },
     {
-      "domain": "gameofdupes.com",
-      "store_name": "Game of Dupes Australia",
-      "origin": "https://gameofdupes.com",
-      "score": 62,
+      "domain": "shopfreshlane.com",
+      "store_name": "FreshLane United States",
+      "origin": "https://shopfreshlane.com",
+      "score": 80,
+      "sample": {
+        "products": 13,
+        "variants": 13,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 100
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-23T14:52:06.758Z",
+      "ok": true
+    },
+    {
+      "domain": "shopgridlinetech.com",
+      "store_name": "GridlineTech United States",
+      "origin": "https://shopgridlinetech.com",
+      "score": 52,
+      "sample": {
+        "products": 27,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 51.9,
+        "product_type_pct": 33.3,
+        "useful_description_pct": 51.9,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 51.9
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-23T14:52:07.161Z",
+      "ok": true
+    },
+    {
+      "domain": "shopironspurhauling.com",
+      "store_name": "Iron Spur Hauling United States",
+      "origin": "https://shopironspurhauling.com",
+      "score": 59,
       "sample": {
         "products": 50,
         "variants": 100,
@@ -135,11 +106,11 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 68,
-        "product_type_pct": 68,
-        "useful_description_pct": 68,
+        "vendor_brand_pct": 66,
+        "product_type_pct": 54,
+        "useful_description_pct": 64,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 68
+        "descriptive_title_pct": 62
       },
       "recommendations": [
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
@@ -147,7 +118,94 @@
         "Populate product type/category consistently to strengthen product classification.",
         "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-12-22T14:58:19.184Z",
+      "audited_at": "2026-12-23T14:52:07.747Z",
+      "ok": true
+    },
+    {
+      "domain": "shopivaus.com",
+      "store_name": "SHOPIVA United States",
+      "origin": "https://shopivaus.com",
+      "score": 79,
+      "sample": {
+        "products": 20,
+        "variants": 72,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 90
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-23T14:52:08.055Z",
+      "ok": true
+    },
+    {
+      "domain": "shopj2clothing.com",
+      "store_name": "J2 Clothing United States",
+      "origin": "https://shopj2clothing.com",
+      "score": 38,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 28,
+        "product_type_pct": 0,
+        "useful_description_pct": 28,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 28
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-23T14:52:08.494Z",
+      "ok": true
+    },
+    {
+      "domain": "shopjollykin.com",
+      "store_name": "Jollykin United States",
+      "origin": "https://shopjollykin.com",
+      "score": 17,
+      "sample": {
+        "products": 48,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 0,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 0,
+        "vendor_brand_pct": 45.8,
+        "product_type_pct": 0,
+        "useful_description_pct": 45.8,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 10.4
+      },
+      "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
+      ],
+      "audited_at": "2026-12-23T14:52:09.008Z",
       "ok": true
     }
   ]
