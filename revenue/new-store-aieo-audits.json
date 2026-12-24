@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T14:52:09.064Z",
-  "source_queue_created": "2026-12-23T14:52:05.259Z",
+  "generated_at": "2026-12-24T14:49:55.680Z",
+  "source_queue_created": "2026-12-24T14:49:48.472Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
-  "attempted": 7,
-  "passed": 7,
+  "attempted": 10,
+  "passed": 10,
   "results": [
     {
-      "domain": "shopelitepaws.com",
-      "store_name": "Elite Paws United States",
-      "origin": "https://shopelitepaws.com",
+      "domain": "hemelhomes.com",
+      "store_name": "Hemel Homes India",
+      "origin": "https://hemelhomes.com",
       "score": 80,
       "sample": {
         "products": 50,
@@ -31,17 +31,17 @@
       "recommendations": [
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
       ],
-      "audited_at": "2026-12-23T14:52:06.400Z",
+      "audited_at": "2026-12-24T14:49:49.817Z",
       "ok": true
     },
     {
-      "domain": "shopfreshlane.com",
-      "store_name": "FreshLane United States",
-      "origin": "https://shopfreshlane.com",
-      "score": 80,
+      "domain": "hermitee.com",
+      "store_name": "Hermitee United States",
+      "origin": "https://hermitee.com",
+      "score": 27,
       "sample": {
-        "products": 13,
-        "variants": 13,
+        "products": 50,
+        "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -49,142 +49,87 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
+        "vendor_brand_pct": 6,
+        "product_type_pct": 6,
+        "useful_description_pct": 0,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 4
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-24T14:49:51.213Z",
+      "ok": true
+    },
+    {
+      "domain": "heyferia.com",
+      "store_name": "Feria United Kingdom",
+      "origin": "https://heyferia.com",
+      "score": 12,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 9,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 9,
+        "vendor_brand_pct": 36,
+        "product_type_pct": 12,
+        "useful_description_pct": 6,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 22
+      },
+      "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
+      ],
+      "audited_at": "2026-12-24T14:49:51.826Z",
+      "ok": true
+    },
+    {
+      "domain": "hiepphatwoodcrafts.com",
+      "store_name": "HIEPPHAT Art Co.,Ltd United States",
+      "origin": "https://hiepphatwoodcrafts.com",
+      "score": 45,
+      "sample": {
+        "products": 14,
+        "variants": 14,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 0,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 0,
         "vendor_brand_pct": 100,
-        "product_type_pct": 100,
+        "product_type_pct": 0,
         "useful_description_pct": 100,
         "image_alt_text_pct": 0,
         "descriptive_title_pct": 100
       },
       "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-23T14:52:06.758Z",
-      "ok": true
-    },
-    {
-      "domain": "shopgridlinetech.com",
-      "store_name": "GridlineTech United States",
-      "origin": "https://shopgridlinetech.com",
-      "score": 52,
-      "sample": {
-        "products": 27,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 51.9,
-        "product_type_pct": 33.3,
-        "useful_description_pct": 51.9,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 51.9
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
+        "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-23T14:52:07.161Z",
+      "audited_at": "2026-12-24T14:49:52.219Z",
       "ok": true
     },
     {
-      "domain": "shopironspurhauling.com",
-      "store_name": "Iron Spur Hauling United States",
-      "origin": "https://shopironspurhauling.com",
-      "score": 59,
+      "domain": "hindbagaccessoires.com",
+      "store_name": "Hindbag France",
+      "origin": "https://hindbagaccessoires.com",
+      "score": 18,
       "sample": {
         "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 66,
-        "product_type_pct": 54,
-        "useful_description_pct": 64,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 62
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-23T14:52:07.747Z",
-      "ok": true
-    },
-    {
-      "domain": "shopivaus.com",
-      "store_name": "SHOPIVA United States",
-      "origin": "https://shopivaus.com",
-      "score": 79,
-      "sample": {
-        "products": 20,
-        "variants": 72,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 90
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-23T14:52:08.055Z",
-      "ok": true
-    },
-    {
-      "domain": "shopj2clothing.com",
-      "store_name": "J2 Clothing United States",
-      "origin": "https://shopj2clothing.com",
-      "score": 38,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 28,
-        "product_type_pct": 0,
-        "useful_description_pct": 28,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 28
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-23T14:52:08.494Z",
-      "ok": true
-    },
-    {
-      "domain": "shopjollykin.com",
-      "store_name": "Jollykin United States",
-      "origin": "https://shopjollykin.com",
-      "score": 17,
-      "sample": {
-        "products": 48,
         "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
@@ -193,11 +138,11 @@
         "identifiers_pct": 0,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 0,
-        "vendor_brand_pct": 45.8,
-        "product_type_pct": 0,
-        "useful_description_pct": 45.8,
+        "vendor_brand_pct": 36,
+        "product_type_pct": 32,
+        "useful_description_pct": 32,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 10.4
+        "descriptive_title_pct": 30
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
@@ -205,7 +150,157 @@
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-23T14:52:09.008Z",
+      "audited_at": "2026-12-24T14:49:52.552Z",
+      "ok": true
+    },
+    {
+      "domain": "holmlind.com",
+      "store_name": "Holm & Lind Norway",
+      "origin": "https://holmlind.com",
+      "score": 31,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 10,
+        "product_type_pct": 10,
+        "useful_description_pct": 10,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 10
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-24T14:49:53.289Z",
+      "ok": true
+    },
+    {
+      "domain": "homeeworld.com",
+      "store_name": "Home World Brazil",
+      "origin": "https://homeeworld.com",
+      "score": 46,
+      "sample": {
+        "products": 34,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 38.2,
+        "product_type_pct": 38.2,
+        "useful_description_pct": 38.2,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 38.2
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-24T14:49:53.751Z",
+      "ok": true
+    },
+    {
+      "domain": "homenfair.com",
+      "store_name": "Home&Fair United States",
+      "origin": "https://homenfair.com",
+      "score": 65,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 72,
+        "product_type_pct": 72,
+        "useful_description_pct": 72,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 72
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-24T14:49:54.617Z",
+      "ok": true
+    },
+    {
+      "domain": "homeorn.com",
+      "store_name": "Homeorn United States",
+      "origin": "https://homeorn.com",
+      "score": 35,
+      "sample": {
+        "products": 28,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 17.9,
+        "product_type_pct": 17.9,
+        "useful_description_pct": 17.9,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 17.9
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-24T14:49:55.013Z",
+      "ok": true
+    },
+    {
+      "domain": "hollisprescott.com",
+      "store_name": "Hollis & Prescott United States",
+      "origin": "https://hollisprescott.com",
+      "score": 33,
+      "sample": {
+        "products": 50,
+        "variants": 100,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 14,
+        "product_type_pct": 14,
+        "useful_description_pct": 14,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 14
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
+        "Populate vendor/brand consistently across the catalog."
+      ],
+      "audited_at": "2026-12-24T14:49:55.599Z",
       "ok": true
     }
   ]
