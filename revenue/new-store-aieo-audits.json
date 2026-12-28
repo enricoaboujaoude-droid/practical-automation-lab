@@ -1,80 +1,20 @@
 {
-  "generated_at": "2026-12-27T14:31:22.229Z",
-  "source_queue_created": "2026-12-27T14:31:15.116Z",
+  "generated_at": "2026-12-28T17:44:41.606Z",
+  "source_queue_created": "2026-12-28T17:44:36.258Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
-  "attempted": 9,
-  "passed": 9,
+  "attempted": 10,
+  "passed": 10,
   "results": [
     {
-      "domain": "gadigix.com",
-      "store_name": "Gadigix India",
-      "origin": "https://gadigix.com",
-      "score": 44,
+      "domain": "asukarhome.com",
+      "store_name": "Asukar Home Lebanon",
+      "origin": "https://asukarhome.com",
+      "score": 71,
       "sample": {
-        "products": 32,
-        "variants": 32,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 3.1,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 3.1,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 3.1,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 75
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
-      ],
-      "audited_at": "2026-12-27T14:31:16.309Z",
-      "ok": true
-    },
-    {
-      "domain": "gadyn.com",
-      "store_name": "Gadyn India",
-      "origin": "https://gadyn.com",
-      "score": 44,
-      "sample": {
-        "products": 31,
-        "variants": 31,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 3.2,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 3.2,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 3.2,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 74.2
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
-      ],
-      "audited_at": "2026-12-27T14:31:18.800Z",
-      "ok": true
-    },
-    {
-      "domain": "getcartools.com",
-      "store_name": "Cartools & More United States",
-      "origin": "https://getcartools.com",
-      "score": 57,
-      "sample": {
-        "products": 50,
-        "variants": 100,
+        "products": 18,
+        "variants": 22,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -82,93 +22,87 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 62,
-        "product_type_pct": 50,
-        "useful_description_pct": 58,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 100,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 60
+        "descriptive_title_pct": 5.6
       },
       "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
+        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
       ],
-      "audited_at": "2026-12-27T14:31:19.237Z",
+      "audited_at": "2026-12-28T17:44:37.435Z",
       "ok": true
     },
     {
-      "domain": "getdenimtears.com",
-      "store_name": "Denim Tears United States",
-      "origin": "https://getdenimtears.com",
-      "score": 15,
+      "domain": "atelierangelly.com",
+      "store_name": "Atelier Angelly France",
+      "origin": "https://atelierangelly.com",
+      "score": 44,
       "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 34,
-        "product_type_pct": 0,
-        "useful_description_pct": 34,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 26
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-27T14:31:20.354Z",
-      "ok": true
-    },
-    {
-      "domain": "getdreamhaven.com",
-      "store_name": "Dream Haven United States",
-      "origin": "https://getdreamhaven.com",
-      "score": 16,
-      "sample": {
-        "products": 47,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 44.7,
-        "product_type_pct": 0,
-        "useful_description_pct": 44.7,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 8.5
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-27T14:31:20.702Z",
-      "ok": true
-    },
-    {
-      "domain": "gensenstudio.com",
-      "store_name": "Gensen Studio Switzerland",
-      "origin": "https://gensenstudio.com",
-      "score": 62,
-      "sample": {
-        "products": 14,
+        "products": 16,
         "variants": 18,
         "product_limit": 50,
         "variant_limit": 100
       },
       "coverage": {
+        "identifiers_pct": 0,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 0,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 0,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 93.8
+      },
+      "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
+      ],
+      "audited_at": "2026-12-28T17:44:37.898Z",
+      "ok": true
+    },
+    {
+      "domain": "atlasnoon.com",
+      "store_name": "Atlas Noon United States",
+      "origin": "https://atlasnoon.com",
+      "score": 80,
+      "sample": {
+        "products": 50,
+        "variants": 50,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 100
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-28T17:44:38.451Z",
+      "ok": true
+    },
+    {
+      "domain": "auboisdormant-nice.com",
+      "store_name": "Au Bois Dormant Nice France",
+      "origin": "https://auboisdormant-nice.com",
+      "score": 70,
+      "sample": {
+        "products": 50,
+        "variants": 99,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
@@ -176,23 +110,163 @@
         "product_type_pct": 0,
         "useful_description_pct": 100,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 21.4
+        "descriptive_title_pct": 98
       },
       "recommendations": [
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
+        "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-27T14:31:21.002Z",
+      "audited_at": "2026-12-28T17:44:38.756Z",
       "ok": true
     },
     {
-      "domain": "geteverydaytech.com",
-      "store_name": "Everyday Tech United States",
-      "origin": "https://geteverydaytech.com",
-      "score": 55,
+      "domain": "aurenoor.com",
+      "store_name": "Aurenoor United Kingdom",
+      "origin": "https://aurenoor.com",
+      "score": 63,
+      "sample": {
+        "products": 50,
+        "variants": 60,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 16,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 96
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-28T17:44:39.110Z",
+      "ok": true
+    },
+    {
+      "domain": "axistop.com",
+      "store_name": "Axistop United States",
+      "origin": "https://axistop.com",
+      "score": 59,
+      "sample": {
+        "products": 50,
+        "variants": 75,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 2,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 88
+      },
+      "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-28T17:44:39.431Z",
+      "ok": true
+    },
+    {
+      "domain": "b-obviously.com",
+      "store_name": "B, Obviously United States",
+      "origin": "https://b-obviously.com",
+      "score": 22,
       "sample": {
         "products": 21,
+        "variants": 34,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 0,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 0,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 0,
+        "useful_description_pct": 9.5,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 52.4
+      },
+      "recommendations": [
+        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
+      ],
+      "audited_at": "2026-12-28T17:44:39.820Z",
+      "ok": true
+    },
+    {
+      "domain": "azimutconcept-nice.com",
+      "store_name": "Azimut Concept Nice France",
+      "origin": "https://azimutconcept-nice.com",
+      "score": 70,
+      "sample": {
+        "products": 50,
+        "variants": 84,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 0,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 98
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification."
+      ],
+      "audited_at": "2026-12-28T17:44:40.153Z",
+      "ok": true
+    },
+    {
+      "domain": "bangkoksupply.com",
+      "store_name": "Bangkoksupply United States",
+      "origin": "https://bangkoksupply.com",
+      "score": 80,
+      "sample": {
+        "products": 50,
+        "variants": 50,
+        "product_limit": 50,
+        "variant_limit": 100
+      },
+      "coverage": {
+        "identifiers_pct": 100,
+        "gtin_barcode_pct": 0,
+        "sku_mpn_pct": 100,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 100,
+        "image_alt_text_pct": 0,
+        "descriptive_title_pct": 100
+      },
+      "recommendations": [
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
+      ],
+      "audited_at": "2026-12-28T17:44:40.522Z",
+      "ok": true
+    },
+    {
+      "domain": "bargora.com",
+      "store_name": "Bargora United States",
+      "origin": "https://bargora.com",
+      "score": 32,
+      "sample": {
+        "products": 50,
         "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
@@ -201,11 +275,11 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 66.7,
-        "product_type_pct": 0,
-        "useful_description_pct": 66.7,
+        "vendor_brand_pct": 12,
+        "product_type_pct": 12,
+        "useful_description_pct": 12,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 61.9
+        "descriptive_title_pct": 12
       },
       "recommendations": [
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
@@ -213,66 +287,7 @@
         "Populate product type/category consistently to strengthen product classification.",
         "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-12-27T14:31:21.404Z",
-      "ok": true
-    },
-    {
-      "domain": "getgenevamd.com",
-      "store_name": "GenevaMD Switzerland",
-      "origin": "https://getgenevamd.com",
-      "score": 66,
-      "sample": {
-        "products": 47,
-        "variants": 57,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 93,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 93,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 55.3,
-        "useful_description_pct": 63.8,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 93.6
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification."
-      ],
-      "audited_at": "2026-12-27T14:31:21.866Z",
-      "ok": true
-    },
-    {
-      "domain": "gethandpicked.com",
-      "store_name": "Handpicked Co. United States",
-      "origin": "https://gethandpicked.com",
-      "score": 48,
-      "sample": {
-        "products": 16,
-        "variants": 42,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 47.6,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 47.6,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 0,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 12.5
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
-      ],
-      "audited_at": "2026-12-27T14:31:22.174Z",
+      "audited_at": "2026-12-28T17:44:41.562Z",
       "ok": true
     }
   ]
