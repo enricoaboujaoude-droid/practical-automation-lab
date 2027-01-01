@@ -1,50 +1,20 @@
 {
-  "generated_at": "2026-12-31T15:15:56.470Z",
-  "source_queue_created": "2026-12-31T15:15:51.725Z",
+  "generated_at": "2027-01-01T15:48:00.399Z",
+  "source_queue_created": "2027-01-01T15:47:55.974Z",
   "api": "https://br-wild-truth-b2gxc5zl-palmarket.compute.c-6.eu-central-1.aws.neon.tech/api/shopify-aieo-quick-audit",
   "samples_only": true,
   "no_contact_details_embedded": true,
-  "attempted": 9,
-  "passed": 9,
+  "attempted": 5,
+  "passed": 4,
   "results": [
     {
-      "domain": "owenandosborn.com",
-      "store_name": "Owen & Osborn United Kingdom",
-      "origin": "https://owenandosborn.com",
-      "score": 53,
+      "domain": "beitbemazag.com",
+      "store_name": "بيت بمزاج Egypt",
+      "origin": "https://beitbemazag.com",
+      "score": 58,
       "sample": {
-        "products": 34,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 50,
-        "product_type_pct": 50,
-        "useful_description_pct": 50,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 50
-      },
-      "recommendations": [
-        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
-      ],
-      "audited_at": "2026-12-31T15:15:52.958Z",
-      "ok": true
-    },
-    {
-      "domain": "ozarkhuntsman.com",
-      "store_name": "Ozark Huntsman United States",
-      "origin": "https://ozarkhuntsman.com",
-      "score": 73,
-      "sample": {
-        "products": 16,
-        "variants": 31,
+        "products": 25,
+        "variants": 32,
         "product_limit": 50,
         "variant_limit": 100
       },
@@ -53,23 +23,24 @@
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
         "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
+        "product_type_pct": 0,
+        "useful_description_pct": 48,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 31.3
+        "descriptive_title_pct": 88
       },
       "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
+        "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-31T15:15:53.365Z",
+      "audited_at": "2027-01-01T15:47:57.008Z",
       "ok": true
     },
     {
-      "domain": "pakistansabzimandi.com",
-      "store_name": "Pakistan Sabzi Mandi Pakistan",
-      "origin": "https://pakistansabzimandi.com",
-      "score": 53,
+      "domain": "bigmactool.com",
+      "store_name": "BigMacTool United States",
+      "origin": "https://bigmactool.com",
+      "score": 62,
       "sample": {
         "products": 50,
         "variants": 50,
@@ -77,88 +48,33 @@
         "variant_limit": 100
       },
       "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 76
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
-      ],
-      "audited_at": "2026-12-31T15:15:53.791Z",
-      "ok": true
-    },
-    {
-      "domain": "pandosearchparty.com",
-      "store_name": "ThePandoSearchParty United States",
-      "origin": "https://pandosearchparty.com",
-      "score": 36,
-      "sample": {
-        "products": 23,
-        "variants": 72,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 0,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 0,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 0,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 13
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Use descriptive product titles that identify the product and key variant rather than short or generic labels."
-      ],
-      "audited_at": "2026-12-31T15:15:54.130Z",
-      "ok": true
-    },
-    {
-      "domain": "parentxavier.com",
-      "store_name": "Parent Xavier France",
-      "origin": "https://parentxavier.com",
-      "score": 58,
-      "sample": {
-        "products": 50,
-        "variants": 100,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 74,
-        "product_type_pct": 0,
-        "useful_description_pct": 74,
+        "vendor_brand_pct": 100,
+        "product_type_pct": 100,
+        "useful_description_pct": 12,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 72
+        "descriptive_title_pct": 100
       },
       "recommendations": [
         "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
-        "Populate product type/category consistently to strengthen product classification.",
-        "Populate vendor/brand consistently across the catalog."
+        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
       ],
-      "audited_at": "2026-12-31T15:15:54.576Z",
+      "audited_at": "2027-01-01T15:47:57.578Z",
       "ok": true
     },
     {
-      "domain": "pardonmytees.com",
-      "store_name": "Pardon My Tees United States",
-      "origin": "https://pardonmytees.com",
-      "score": 72,
+      "domain": "bikerstivaletto.com",
+      "store_name": "Biker Stivaletto France",
+      "ok": false,
+      "reason": "audit_unavailable"
+    },
+    {
+      "domain": "bilvore-m.com",
+      "store_name": "Bilvore-M United States",
+      "origin": "https://bilvore-m.com",
+      "score": 65,
       "sample": {
         "products": 20,
         "variants": 100,
@@ -169,66 +85,41 @@
         "identifiers_pct": 100,
         "gtin_barcode_pct": 0,
         "sku_mpn_pct": 100,
-        "vendor_brand_pct": 85,
-        "product_type_pct": 85,
-        "useful_description_pct": 85,
+        "vendor_brand_pct": 75,
+        "product_type_pct": 60,
+        "useful_description_pct": 75,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 85
+        "descriptive_title_pct": 75
       },
       "recommendations": [
+        "Expand product descriptions with concrete attributes, use cases, materials/specifications, and differentiators that AI shopping systems can extract.",
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
+        "Populate product type/category consistently to strengthen product classification.",
         "Populate vendor/brand consistently across the catalog."
       ],
-      "audited_at": "2026-12-31T15:15:54.955Z",
+      "audited_at": "2027-01-01T15:47:59.237Z",
       "ok": true
     },
     {
-      "domain": "partspivot.com",
-      "store_name": "Global Phone Replace United States",
-      "origin": "https://partspivot.com",
-      "score": 80,
+      "domain": "black-jumpsuit.com",
+      "store_name": "Black Jumpsuit France",
+      "origin": "https://black-jumpsuit.com",
+      "score": 39,
       "sample": {
-        "products": 50,
-        "variants": 50,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 100,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 100,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-31T15:15:55.311Z",
-      "ok": true
-    },
-    {
-      "domain": "patiovia.com",
-      "store_name": "PatioVia United States",
-      "origin": "https://patiovia.com",
-      "score": 38,
-      "sample": {
-        "products": 50,
+        "products": 30,
         "variants": 100,
         "product_limit": 50,
         "variant_limit": 100
       },
       "coverage": {
-        "identifiers_pct": 34,
+        "identifiers_pct": 0,
         "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 34,
-        "vendor_brand_pct": 54,
-        "product_type_pct": 54,
-        "useful_description_pct": 54,
+        "sku_mpn_pct": 0,
+        "vendor_brand_pct": 70,
+        "product_type_pct": 70,
+        "useful_description_pct": 70,
         "image_alt_text_pct": 0,
-        "descriptive_title_pct": 54
+        "descriptive_title_pct": 70
       },
       "recommendations": [
         "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
@@ -236,35 +127,7 @@
         "Add descriptive image alt text so multimodal/AI search systems receive explicit product context.",
         "Populate product type/category consistently to strengthen product classification."
       ],
-      "audited_at": "2026-12-31T15:15:55.982Z",
-      "ok": true
-    },
-    {
-      "domain": "paunart.com",
-      "store_name": "Paunart United States",
-      "origin": "https://paunart.com",
-      "score": 75,
-      "sample": {
-        "products": 14,
-        "variants": 14,
-        "product_limit": 50,
-        "variant_limit": 100
-      },
-      "coverage": {
-        "identifiers_pct": 78.6,
-        "gtin_barcode_pct": 0,
-        "sku_mpn_pct": 78.6,
-        "vendor_brand_pct": 100,
-        "product_type_pct": 100,
-        "useful_description_pct": 100,
-        "image_alt_text_pct": 0,
-        "descriptive_title_pct": 100
-      },
-      "recommendations": [
-        "Increase GTIN or SKU/MPN coverage so shopping agents can resolve products and variants reliably.",
-        "Add descriptive image alt text so multimodal/AI search systems receive explicit product context."
-      ],
-      "audited_at": "2026-12-31T15:15:56.331Z",
+      "audited_at": "2027-01-01T15:48:00.234Z",
       "ok": true
     }
   ]
